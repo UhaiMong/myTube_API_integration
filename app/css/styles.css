@@ -1,0 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+.active {
+  color: white;
+  background-color: #e02727;
+}
